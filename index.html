@@ -3,26 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css"
-    <title>My First Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <title>Keshav Dubey - Visual and Product Designer</title>
 </head>
 <body>
+    <p class="announcement">Keshav Dubey - GIT 215</p>
     <header>
-        <h1>My First Portfolio</h1>
-        <p>Designing for Humans</p>
+        <h1>Keshav Dubey</h1>
+        <p>Visual and Product Designer</p>
     </header>
     <nav>
         <ul>
-            <li><a href="index.html">home</a></li>
+            <li><a href="index.html" class="current">home</a></li>
             <li><a href="about.html">about</a></li>
             <li><a href="projects.html">projects</a></li>
             <li><a href="resume.html">resume</a></li>
             <li><a href="contact.html">contact</a></li>
-
         </ul>
     </nav>
-    <main></main>
-    <footer></footer>
-        <p> Built by Keshav Dubey</p>
+    <main>
+        <section id="intro">
+            <h2>Designing for humans</h2>
+            <p>I'm a Graphic Information Technology student at Arizona State University and an art director at AdWorks, a student-led ad agency. I make promotional graphics, brand identities, posters, and web designs that connect with people.</p>
+            <a href="about.html" class="button button-primary">More about me</a>
+        </section>
+
+        <!-- featured work: 3 cards, full list is on projects.html -->
+        <section id="featured">
+            <h2>Featured client projects</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <img class="landscape" src="https://framerusercontent.com/images/fkXebJOHKeN1au3m8ShOo8NZZ8.png" alt="Promotional graphics made for The Design School at Arizona State University">
+                    <h3>The Design School @ ASU</h3>
+                    <p class="tag">Graphic Design Assistant</p>
+                    <p>Promotional graphics that advertise ASU's design program and its new events.</p>
+                </article>
+                <article class="card">
+                    <img class="landscape" src="https://framerusercontent.com/images/R14D5s0HoTLNxTFcsLieESWwLXc.jpg" alt="Creative direction for the NFL campaign in the National Student Advertising Competition">
+                    <h3>NFL x NSAC</h3>
+                    <p class="tag">Creative Director</p>
+                    <p>Led creative strategy and the plansbook for ASU's team, which scored bronze.</p>
+                </article>
+                <article class="card">
+                    <img class="landscape" src="https://framerusercontent.com/images/vKcGHxHQbxh0TFvJqLElo4Zao.jpg" alt="Print and social materials designed for the Arizona Board of Regents">
+                    <h3>Arizona Board of Regents</h3>
+                    <p class="tag">Graphic Design Intern</p>
+                    <p>Print, social, and web materials for the ABOR and College Ready AZ brands.</p>
+                </article>
+            </div>
+            <p><a href="projects.html" class="button button-secondary">See all projects</a></p>
+        </section>
+
+        <section id="skills">
+            <h2>What I bring to the table</h2>
+            <p>Multitudes of skillsets applicable in any field with a screen.</p>
+            <ul class="pill-list">
+                <li>Marketing</li>
+                <li>Branding</li>
+                <li>Visual Design</li>
+                <li>User Interface Design</li>
+                <li>Social Media</li>
+                <li>Poster Work</li>
+                <li>Print Design</li>
+                <li>Art Direction</li>
+            </ul>
+        </section>
+    </main>
+    <aside>
+        <h2>Let's connect!</h2>
+        <p>Always more than happy to answer any inquiries. Just shoot a message :)</p>
+        <a href="contact.html" class="button button-secondary">Go to my contact sheet</a>
+    </aside>
+    <footer>
+        <p>Built by Keshav Dubey for GIT 215.</p>
+        <p>Claude used to generate some written copy approved by Keshav Dubey. All HTML and CSS built by Keshav Dubey.</p>
+    </footer>
 </body>
 </html>

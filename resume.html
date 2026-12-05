@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="styles.css"
-    <title>My Resume</title>
+    <link rel="stylesheet" href="styles.css">
+    <title>Resume - Keshav Dubey</title>
 </head>
 <body>
+    <p class="announcement">Keshav Dubey - GIT 215</p>
     <header>
         <h1>My Resume</h1>
         <p>Designing for Humans</p>
@@ -16,19 +17,68 @@
             <li><a href="index.html">home</a></li>
             <li><a href="about.html">about</a></li>
             <li><a href="projects.html">projects</a></li>
-            <li><a href="resume.html">resume</a></li>
+            <li><a href="resume.html" class="current">resume</a></li>
             <li><a href="contact.html">contact</a></li>
-
         </ul>
     </nav>
     <main>
-        <section>
+        <section id="education">
             <h2>Education</h2>
+            <div class="entry">
+                <h3>B.S. Graphic Information Technology (User Experience) @ ASU</h3>
+                <p class="date">Fall 2025 - Spring 2029</p>
+                <p>Studying design, UX, and web. Senior capstone: a personal branding and UX study.</p>
+            </div>
+        </section>
+
+        <section id="experience">
             <h2>Experience</h2>
+            <div class="entry">
+                <h3>Graphic Design Assistant, The Design School @ ASU</h3>
+                <p class="date">Mar 2026 - Current</p>
+                <p>Promotional graphics for the design program and its events.</p>
+            </div>
+            <div class="entry">
+                <h3>Graphic Designer @ Indibar</h3>
+                <p class="date">Aug 2025 - Current</p>
+                <p>Digital posts, signage, and menus across two restaurant brands.</p>
+            </div>
+            <div class="entry">
+                <h3>Member & Art Director @ Adworks</h3>
+                <p class="date">Fall 2025 - Current</p>
+                <p>Art director on the N!CK'S candy launch team: social media, 3D mockups, and slide decks.</p>
+            </div>
+            <div class="entry">
+                <h3>Graphic Design Intern @ Arizona Board of Regents</h3>
+                <p class="date">Summer 2026</p>
+                <p>Print, social, and web materials for the ABOR and College Ready AZ brands.</p>
+            </div>
+            <div class="entry">
+                <h3>Creative Director @ NFL x NSAC</h3>
+                <p class="date">2025-26 competition</p>
+                <p>Led creative strategy and the plansbook for ASU's team, which earned bronze.</p>
+            </div>
+        </section>
+
+        <section id="skillsets">
             <h2>Skillsets</h2>
+            <ul class="pill-list">
+                <li>Photoshop</li>
+                <li>InDesign</li>
+                <li>Illustrator</li>
+                <li>Figma</li>
+                <li>Dimension</li>
+                <li>Framer</li>
+                <li>Branding</li>
+                <li>UX Design</li>
+                <li>Art Direction</li>
+                <li>Print Design</li>
+            </ul>
         </section>
     </main>
-    <footer></footer>
-        <p> Built by Keshav Dubey</p>
+    <footer>
+        <p>Built by Keshav Dubey for GIT 215.</p>
+        <p>Claude used to generate some written copy approved by Keshav Dubey. All HTML and CSS built by Keshav Dubey.</p>
+    </footer>
 </body>
 </html>
