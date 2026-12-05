@@ -1,13 +1,189 @@
-/* CSS */
-/* Color Palette
-deep black= #05080D
-slate blue= #65768C
-steel blue= #263640
-burnt orange=#BF5B04
-earth=#733917
-*/
 
-/* GLOBAL (base) MOBILE FIRST */
+/* layout only */
+/* page: white, text: black, boxes: light gray, lines: gray */
+ 
+/* global style */
 body {
-    background-color: #65768C;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #000000;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    line-height: 1.5;
 }
+ 
+/* top bar */
+.announcement {
+    order: -2;
+    margin: 0;
+    padding: 0.5rem 1rem;
+    background-color: #dddddd;
+    text-align: center;
+}
+ 
+/* navbar (flex) */
+nav {
+    order: -1;
+    border-bottom: 1px solid #999999;
+    padding: 0.5rem 1rem;
+}
+ 
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+ 
+nav a {
+    padding: 0.4rem 0.8rem;
+    display: inline-block;
+}
+ 
+nav a.current {
+    font-weight: bold;
+    text-decoration: none;
+}
+ 
+/* header */
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+ 
+header h1 {
+    margin: 0;
+}
+ 
+/* main layout (grid) */
+main {
+    display: grid;
+    gap: 2rem;
+    padding: 1rem;
+}
+ 
+/* buttons */
+.button {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border: 1px solid #000000;
+    color: #000000;
+    text-decoration: none;
+}
+ 
+/* project cards */
+.card-grid {
+    display: grid;
+    gap: 1rem;
+}
+ 
+.card {
+    background-color: #eeeeee;
+    padding: 1rem;
+}
+ 
+/* role label on a card */
+.tag {
+    display: inline-block;
+    margin: 0;
+    padding: 0.2rem 0.6rem;
+    background-color: #999999;
+    color: #ffffff;
+}
+ 
+/* skill and tool lists */
+.pill-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+ 
+.pill-list li {
+    padding: 0.2rem 0.8rem;
+    border: 1px solid #999999;
+}
+ 
+/* images */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+ 
+.landscape {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+ 
+/* resume entries */
+.entry {
+    border-top: 1px solid #999999;
+    padding-top: 0.5rem;
+    margin-bottom: 1rem;
+}
+ 
+/* contact sheet */
+.contact-list {
+    list-style: none;
+    padding: 0;
+}
+ 
+.contact-list li {
+    border-top: 1px solid #999999;
+    padding: 0.5rem 0;
+}
+ 
+.contact-list span {
+    display: block;
+    font-size: 0.8rem;
+}
+ 
+/* aside (notes box) */
+aside {
+    background-color: #dddddd;
+    padding: 1rem;
+    margin: 1rem;
+}
+ 
+footer {
+    background-color: #dddddd;
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+}
+ 
+/* ====== MEDIA QUERY (MEDIUM) ==== */
+@media screen and (min-width:700px) {
+    main {
+        width: 100%;
+        max-width: 1100px;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+ 
+    .two-col {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+ 
+    .card-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+ 
+/* ====== MEDIA QUERY (LARGE) ==== */
+@media screen and (min-width:1000px) {
+    .card-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+ 
